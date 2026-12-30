@@ -1,0 +1,13 @@
+{
+ "given_name_records": 117820,
+ "distinct_given_names": 105966,
+ "year_rows": 2181032,
+ "surnames": 162254,
+ "clusters": 3168,
+ "forms": 26110,
+ "total_recorded_births": 375362447,
+ "language_stocks": 79,
+ "language_name_rows": 551624,
+ "popular_nicknames": 745,
+ "popular_nickname_canonicals": 437
+}
